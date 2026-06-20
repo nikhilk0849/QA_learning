@@ -3,3 +3,4 @@ I am learning QA and Linux.
 I want to become a QA Engineer.
 Learning Git on Ubuntu.
 Learning API Testing next.
+Practicing the updates if happened in local machine  - june 20
