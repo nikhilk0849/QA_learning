@@ -4,3 +4,4 @@ I want to become a QA Engineer.
 Learning Git on Ubuntu.
 Learning API Testing next.
 Practicing the updates if happened in local machine  - june 20
+Checking to push command from local machine to githun. - june 20
